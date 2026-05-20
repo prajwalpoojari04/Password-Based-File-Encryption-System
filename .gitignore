@@ -1,0 +1,14 @@
+# Executables
+encrypt
+encryption_system
+
+# Output files
+output/
+logs/
+
+# Encrypted files
+*.dat
+*.txt
+
+# Temporary files
+*.o
